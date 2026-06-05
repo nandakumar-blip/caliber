@@ -1,0 +1,41 @@
+@use '../abstracts/variables' as *;
+
+.site-footer {
+  background: $dark;
+  color: rgba($white, 0.88);
+  padding: 3rem 0 2rem;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(180px, 1fr));
+  gap: 2rem;
+}
+
+.footer-grid h4,
+.footer-grid h5 {
+  color: $white;
+  margin-bottom: 1rem;
+}
+
+.footer-grid p,
+.footer-grid li,
+.footer-grid a {
+  color: rgba($white, 0.76);
+}
+
+.footer-grid li {
+  margin-bottom: 0.75rem;
+}
+
+.footer-bottom {
+  margin-top: 2rem;
+  text-align: center;
+  color: rgba($white, 0.6);
+}
+
+@media (max-width: 768px) {
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+}

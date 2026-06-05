@@ -1,0 +1,67 @@
+@use '../abstracts/variables' as *;
+
+body {
+  min-height: 100vh;
+  background: $background;
+}
+
+main {
+  min-height: calc(100vh - 120px);
+}
+
+.container {
+  width: min(1140px, calc(100% - 3rem));
+  margin: 0 auto;
+}
+
+.section-block {
+  padding: 5rem 0;
+}
+
+.light-bg {
+  background: $white;
+}
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.95rem 1.7rem;
+  border-radius: 999px;
+  transition: transform 0.3s ease, background 0.3s ease;
+  font-weight: 600;
+}
+
+.button-primary {
+  background: $primary;
+  color: $white;
+}
+
+.button-secondary {
+  background:lightgrey;
+  color: $primary;
+}
+
+.button:hover {
+  transform: translateY(-2px);
+}
+
+.eyebrow {
+  display: inline-block;
+  margin-bottom: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  color: $secondary;
+  font-size: 0.85rem;
+}
+
+.card-grid {
+  display: grid;
+  gap: 1.5rem;
+}
+
+@media (max-width: 768px) {
+  h1 { font-size: 2.4rem; }
+  h2 { font-size: 2rem; }
+}

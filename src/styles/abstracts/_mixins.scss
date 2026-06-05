@@ -1,0 +1,20 @@
+@use './variables' as *;
+
+@mixin respond($breakpoint) {
+  @if $breakpoint == small {
+    @media (max-width: 767px) { @content; }
+  }
+  @else if $breakpoint == medium {
+    @media (max-width: 991px) { @content; }
+  }
+  @else if $breakpoint == large {
+    @media (max-width: 1199px) { @content; }
+  }
+}
+
+@mixin card-style {
+  background: $white;
+  border: 1px solid rgba(13, 59, 114, 0.08);
+  border-radius: 20px;
+  box-shadow: $shadow;
+}

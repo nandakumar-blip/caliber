@@ -1,0 +1,329 @@
+@use '../abstracts/variables' as *;
+@use '../abstracts/mixins' as *;
+
+.hero-section {
+  background: linear-gradient(135deg, rgba(0, 86, 179, 0.95), rgba(0, 163, 255, 0.9));
+  color: $white;
+  padding: 6rem 0 4rem;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-section::before {
+  content: '';
+  position: absolute;
+  top: -40px;
+  right: -120px;
+  width: 420px;
+  height: 420px;
+  background: rgba($white, 0.12);
+  border-radius: 50%;
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 0.9fr;
+  align-items: center;
+  gap: 2rem;
+}
+
+.hero-copy h1 {
+  max-width: 620px;
+}
+
+.hero-copy p {
+  margin: 1.5rem 0 2rem;
+  max-width: 560px;
+  color: rgba($white, 0.95);
+}
+
+.hero-actions .button {
+  min-width: 150px;
+}
+
+.hero-logos {
+  margin-top: 2rem;
+}
+
+.hero-logos span {
+  display: block;
+  color: rgba($white, 0.72);
+  margin-bottom: 1rem;
+  font-size: 0.95rem;
+}
+
+.brand-logos {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, max-content));
+  gap: 0.85rem 1.25rem;
+  align-items: center;
+}
+
+.brand-logos span {
+  background: rgba($white, 0.16);
+  padding: 0.85rem 1rem;
+  border-radius: 999px;
+  font-size: 0.95rem;
+}
+
+.hero-visual {
+  position: relative;
+  min-height: 420px;
+}
+
+.hero-image {
+  width: 100%;
+  height: auto;
+  border-radius: 2rem;
+  display: block;
+  box-shadow: 0 35px 90px rgba(15, 54, 102, 0.18);
+}
+
+.hero-card {
+  @include card-style;
+  position: absolute;
+  bottom: -1rem;
+  right: 0;
+  width: min(320px, 100%);
+  background: $white;
+  color: $dark;
+  padding: 1.75rem;
+  border: none;
+}
+
+.hero-card .stat {
+  font-size: 3rem;
+  display: block;
+  margin-bottom: 0.75rem;
+  color: $primary;
+}
+
+.about-hero,
+.services-visual,
+.map-image {
+  margin-bottom: 2.5rem;
+}
+
+.about-hero img,
+.services-visual img,
+.map-image img {
+  width: 100%;
+  border-radius: 2rem;
+  display: block;
+}
+
+.hero-card .stat {
+  font-size: 3rem;
+  display: block;
+  margin-bottom: 0.75rem;
+  color: $primary;
+}
+
+.services-grid,
+.industries-grid,
+.jobs-grid,
+.blog-grid,
+.success-grid,
+.carousel-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.value-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 2rem;
+}
+
+.value-cards {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.value-card {
+  @include card-style;
+  padding: 1.75rem;
+}
+
+.stats-section {
+  background: $white;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+
+.stat-card {
+  @include card-style;
+  text-align: center;
+  padding: 2rem;
+}
+
+.stat-card strong {
+  display: block;
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+  color: $primary;
+}
+
+.section-title {
+  margin-bottom: 2rem;
+}
+
+.section-title h2 {
+  margin-top: 0.5rem;
+}
+
+.testimonials-preview .carousel-grid,
+.testimonials-page .carousel-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.blog-layout {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 2rem;
+}
+
+.blog-sidebar .sidebar-panel {
+  @include card-style;
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.blog-sidebar h4,
+.timeline-section h3,
+.awards-panel h3,
+.contact-card h4 {
+  margin-bottom: 1rem;
+}
+
+.job-detail-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 2rem;
+}
+
+.job-detail-copy {
+  background: $white;
+  border-radius: 1.5rem;
+  padding: 2rem;
+  border: 1px solid rgba(13, 59, 114, 0.08);
+}
+
+.job-badges {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  margin-bottom: 1rem;
+}
+
+.job-badges span {
+  background: rgba($secondary, 0.15);
+  color: $primary;
+  padding: 0.4rem 0.9rem;
+  border-radius: 999px;
+}
+
+.job-cta-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 320px;
+  padding: 2rem;
+}
+
+.employer-grid,
+.candidate-grid,
+.contact-grid {
+  display: grid;
+  gap: 2rem;
+}
+
+.employer-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.candidate-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.candidate-card,
+.contact-card {
+  @include card-style;
+  padding: 1.75rem;
+}
+
+.candidate-actions {
+  margin-top: 2rem;
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.map-placeholder {
+  @include card-style;
+  height: 260px;
+  display: grid;
+  place-items: center;
+  color: $muted;
+  background: linear-gradient(135deg, rgba(0, 86, 179, 0.1), rgba(0, 163, 255, 0.08));
+}
+
+.contact-info {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.contact-form-panel {
+  align-self: start;
+}
+
+.contact-cards {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.contact-card {
+  @include card-style;
+  padding: 1.5rem;
+}
+
+.social-links {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.social-links a {
+  color: $primary;
+  font-weight: 600;
+}
+
+@media (max-width: 992px) {
+  .hero-grid,
+  .value-grid,
+  .job-detail-grid,
+  .blog-layout,
+  .employer-grid,
+  .candidate-grid,
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .services-grid,
+  .industries-grid,
+  .jobs-grid,
+  .blog-grid,
+  .success-grid,
+  .carousel-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .contact-cards {
+    grid-template-columns: 1fr;
+  }
+}
